@@ -21,7 +21,6 @@ fn main() {
         if raw.is_empty() {
             continue;
         }
-        // Split into cmd and rest-of-line (rest keeps spaces intact for write data)
         let (cmd, rest) = match raw.split_once(char::is_whitespace) {
             Some((c, r)) => (c, r.trim_start()),
             None => (raw, ""),
